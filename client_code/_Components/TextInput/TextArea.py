@@ -52,7 +52,6 @@ class TextArea(TextInput):
         self.label = self.label
         self.text = self.text
         self.enabled = self.enabled
-        self.height = self.height
         self.character_limit = self.character_limit
 
         hiddenInput = self.dom_nodes['anvil-m3-textbox']
